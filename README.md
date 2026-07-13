@@ -1,1 +1,1 @@
-My first readme
+My first repository for Winmingle software Engineering Training
